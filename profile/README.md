@@ -1,5 +1,10 @@
 <div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/auge-science/.github/main/profile/assets/auge-dark.svg">
+  <img src="https://raw.githubusercontent.com/auge-science/.github/main/profile/assets/auge-light.svg" width="112" height="112" alt="AUGE Science logo">
+</picture>
+
 # AUGE Science
 
 **Architecture for Unified and Generalizable Experimentation**
